@@ -23,3 +23,6 @@
 # Search
 - As a user, I can look up products in the search bar. 
 - I can easily find what I need and be able to look through different products that I am interested in. 
+- I can search by name when I start typing in the search bar. The search bar will filter by the first letter regardless of a product name. Regardless if I type all uppercase or lowercase letters, my searches will be filtered by product name. 
+- Once I start typing and find what I need, I can click on that product name which will redirect me to that product detail page. 
+
