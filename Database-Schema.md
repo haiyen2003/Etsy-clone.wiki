@@ -26,4 +26,24 @@
 | updated-at  | datetime  | not null                  |
 
 
-##
+## `ProductReviews`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| review      | string    | not null                  |
+| stars       | integer   | not null                  |
+| productId   | integer   | not null                  |
+| reviewImg   | string    | not null                  |
+| ownerId     | integer   | not null                  |
+| category    | string    | not null                  |
+| created_at  | datetime  | not null                  |
+| updated-at  | datetime  | not null                  |
+
+## `Cart`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| name        | string    | not null                  |
+| about       | string    | not null                  |
