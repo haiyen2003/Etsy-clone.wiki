@@ -17,17 +17,17 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
-| about       | string    | not null                  |
 | description | string    | not null                  |
 | price       | integer   | not null                  |
-| ownerId     | integer   | not null                  |
+| userId      | integer   | not null                  |
 | category    | string    | not null                  |
-| highlights  | string    | not null                  |
+| highlight   | string    | not null                  |
+| previewImage| string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
 
-## `ProductReviews`
+## `Reviews`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -36,12 +36,11 @@
 | stars       | integer   | not null                  |
 | productId   | integer   | not null                  |
 | reviewImg   | string    | not null                  |
-| ownerId     | integer   | not null                  |
-| category    | string    | not null                  |
+| userId      | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated-at  | datetime  | not null                  |
 
-## `Cart`
+## `CartItem`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -49,6 +48,8 @@
 | userId      | integer   | not null                  |
 | productId   | integer   | not null                  |
 | quantity    | integer   | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 ## `Images`
 
