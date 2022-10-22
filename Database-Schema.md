@@ -1,7 +1,4 @@
 
-![](https://files.slack.com/files-pri/T03GU501J-F047NKPCDL3/image.png)
-
-
 ## `Users`
 
 | column name | data type | details                   |
