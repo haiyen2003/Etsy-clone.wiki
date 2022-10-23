@@ -23,25 +23,13 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Users
 
-## Get the Current User GET /api/users/current
-```
-Require Authentication: true
-Successful Response
-Status Code: 200
-Body: {
-“Id”: 1,
-“firstName”: “Tom”,
-“lastName”: “Asta”,
-“Email”: “[tommy@user.io](mailto:tommy@user.io)”,
-“Username”: “thetomster”
-}
-```
+
 ## Log In a User  POST /api/users/login
 ```
 Successful Response
 Status Code: 200
 Body: {
-“Email” or “username”: “[REEEEEE@user.io](mailto:REEEEEE@user.io)” or hellouser,
+“Email”: “[REEEEEE@user.io]",
 “Password”: “password”
 }
 ```
@@ -71,8 +59,7 @@ Successful Response
 Status Code: 200
 Body: {
 firstName: “Bob”,
-lastName:”Swanson”,
-email:  [bob@user.io](mailto:bob@user.io),
+email:  "bob@user.io",
 password: “password”
 }
 ```
