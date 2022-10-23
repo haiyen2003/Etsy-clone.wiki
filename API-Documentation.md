@@ -486,7 +486,7 @@ Body:
 
 # Reviews
 
-## Read all Reviews of a Product by Product Id GET /api/products/:id/reviews
+## Get all Reviews of a Product by Product Id GET /api/reviews/products/:id
 ```
 Request: Authentication NOT required
 Error response: if product :id not found
@@ -497,7 +497,7 @@ Successful response:
 Status code: 200
 Body: [ res.json(reviews) ] + product Id (name, id, about)
 ```
-## Read all Reviews of the Current User GET /api/users/current/reviews
+## Read all Reviews of the Current User GET /api/reviews/
 ```
 Request: Authentication required
 Error response: Authentication required
@@ -507,8 +507,9 @@ Successful response:
 Status code: 200
 Body: res.json(review(id)) + current user (name, id)
 ```	
-## Create a Review for a Product based on the Product’s Id Post /api/products/:id/reviews
+## Create a Review for a Product based on the Product’s Id Post /api/reviews/products/:id
 ```
+POST
 Request: Authentication required and validation required.
 Error response: Authentication error
 Status code: 403
@@ -523,7 +524,7 @@ Successful response:
 Status code: 200
 Body: res.json(review(id)) + product info (name, id, about)
 ```
-## Update a Review for a Product based on the Product’s Id Put /api/products/:id/reviews
+## Update a Review for a Product based on the Product’s Id Put /api/reviews/:id
 ```
 Request: Authentication required currentUser is the review Owner + Validation required.
 Error response: Authentication error
