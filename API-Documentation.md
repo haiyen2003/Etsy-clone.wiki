@@ -118,11 +118,10 @@ Body
     {
       "id": 1,
       "ownerId": 1,
-      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored
-",
-      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror
-",
-      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and mirror effect.Pay attention to this detail before ordering.",
+      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored",
+      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror",
+      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror 
+      and mirror effect.Pay attention to this detail before ordering.",
       "price": 120,
       "category": "Home Decor",
       "highlight": “Handmade”,
@@ -134,7 +133,7 @@ Body
 }
 ```
 
-## Read all Products owned by the Current User GET /api/users/current/products
+## Read all Products owned by the Current User GET /api/products/current
 ```	
 	Returns all the products owned (created) by the current user.
 	
@@ -148,11 +147,10 @@ Body
     {
       "id": 1,
       "ownerId": 1,
-      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored
-",
-      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror
-",
-      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and mirror effect.Pay attention to this detail before ordering.",
+      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored",
+      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror",
+      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and 
+      mirror effect.Pay attention to this detail before ordering.",
       "price": 120,
       "category": "Home Decor",
       "highlight": “Handmade”,
@@ -179,26 +177,24 @@ Body
     {
       "id": 1,
       "ownerId": 1,
-      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored
-",
-      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror
-",
-      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and mirror effect.Pay attention to this detail before ordering.",
+      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored",
+      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror",
+      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror
+      and mirror effect.Pay attention to this detail before ordering.",
       "price": 120,
       "category": "Home Decor",
       "highlight": “Handmade”,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36",
       "previewImage": "https://i.etsystatic.com/25075715/r/il/bac101/3141997968/il_794xN.3141997968_2chr.jpg",
-"numReviews": 5,
-"avgStarRating": 4.5,
-"Owner": {
-    "id": 1,
-    "firstName": "John",
-    "lastName": "Smith"
+      "reviews": [ALL REVIEWS FOR THIS PRODUCT]
+      "avgstars": 4.5,
+      "userId": 1,
+      "firstName": "John",
+      "lastName": "Smith"
   }
     }
-(reviews also need to be showed in this route)When a review is created, it includes productId, I don’t think we need to include review in the product detail route. 
+
 Error Response: Couldn't find a Product with the specified id
 Status Code: 404
 Body:
@@ -218,11 +214,10 @@ Body:
 Request:
 Body:
 	{
-      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored
-",
-      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror
-",
-      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and mirror effect.Pay attention to this detail before ordering.",
+      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored",
+      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror",
+      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror
+       and mirror effect.Pay attention to this detail before ordering.",
       "price": 120,
       "category": "Home Decor",
       "highlight": “Handmade”,
@@ -235,11 +230,10 @@ Body
 {
       "id": 1,
       "ownerId": 1,
-      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored
-",
-      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror
-",
-      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and mirror effect.Pay attention to this detail before ordering.",
+      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored",
+      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror",
+      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror
+       and mirror effect.Pay attention to this detail before ordering.",
       "price": 120,
       "category": "Home Decor",
       "highlight": “Handmade”,
@@ -275,11 +269,10 @@ Body
 	Request:
 Body:
 	{
-      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored
-",
-      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror
-",
-      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and mirror effect.Pay attention to this detail before ordering.",
+      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored",
+      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror",
+      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror
+       and mirror effect.Pay attention to this detail before ordering.",
       "price": 120,
       "category": "Home Decor",
       "highlight": “Handmade”,
@@ -292,11 +285,10 @@ Body
 {
       "id": 1,
       "ownerId": 1,
-      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored
-",
-      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror
-",
-      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror and mirror effect.Pay attention to this detail before ordering.",
+      "name": "Black Large Wall Clock, Real Mirror Clock ,Black colored",
+      "about": "Black Large Wall Clock, Real Mirror Clock ,Black colored numerals on a Silver colored mirror",
+      "description": "Our products are produced from real mirror.You should not choose models made with plexi mirror
+       and mirror effect.Pay attention to this detail before ordering.",
       "price": 120,
       "category": "Home Decor",
       "highlight": “Handmade”,
@@ -322,14 +314,6 @@ Body
   }
 }
  
-Error Response: Couldn't find a Product with the specified id
-Status Code: 404
-Body
-{
-  "message": "Product couldn't be found",
-  "statusCode": 404
-}
-```
 	
 ## Delete a Product Listing DELETE /api/products/:id
 ```
