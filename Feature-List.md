@@ -9,7 +9,7 @@
 
 # Product Listings
 
-- A logged in user has the option to sell their product by filling out valid information with multiple images to show the product. 
+- A logged in user has the option to sell their product by filling out valid information with an image to show the product. 
 - All products can be seen on the homepage.
 - Clicking on a product will redirect a user to a page with details of the product.
 = Logged in users who are selling a product have the option to edit with valid information.
@@ -18,21 +18,21 @@
 
 # Shopping Cart
 
-- Users have the option to add products to their cart but a user who is not logged in will be redirected to sign in with an account/demouser.
+- Users have the option to add products to their cart but a user who is not logged in will have to sign in order to put things in their cart.
 - A product quantity can be increased or decreased to edit how many products a user wants.
 - Products can be removed if a user does not wish to purchase a product no longer.
-- Shopping cart has to be empty after user checkout
+- Shopping cart will be cleared once they approve their purchase. 
 
 
 # Comments/Reviews
 
 - All users can see reviews for each individual product, however, a logged in user has the option to make a review.
 - All reviews created by a user can be seen when clicking on the profile button under the drop-down menu with the name “purchases and reviews”. This will redirect the user to a page showing the user's review and purchases.
-- On the “purchases and reviews” page, the user can edit their own review or delete the review entirely. 
+- On the “my reviews” page, the user can edit their own review or delete the review entirely.
+- Users cannot make a review on a product that they enlisted to sell. 
 
 # Search
 
 - In the search bar, all users can look up a product that they want to view. 
 - User can type in search criteria in the search bar.
-- User can use filter button to create search criteria 
-- Will filter out what the user is searching for then render in the designated page.
+- Just by typing, it will filter out what the user is looking for and will display a message if the product is not found.
