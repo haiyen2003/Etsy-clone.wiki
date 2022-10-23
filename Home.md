@@ -1,1 +1,3 @@
-Welcome to the Etsy-clone wiki!
+Welcome to the Artsy wiki!
+
+-
