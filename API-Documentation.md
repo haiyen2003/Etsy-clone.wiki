@@ -329,16 +329,15 @@ Body:
 }
 ```
 
-# Shopping Cart
+# Cart
 
-## Read all Products in Shopping Cart GET /api/cart
+## Get current user products in cart
 ```
- Get all products by a shopping Cart’s id 
- Return all the products that belong to a cart specified by id.
+ Get all products by current user /api/cartItems/current
 Require Authentication:True
 Request
 Method: Get 
-URL :/api/carts/:cartId
+URL :/api/cartItems/current
 Body: none 
 Successful Response 
 Status Code:201
@@ -363,13 +362,13 @@ Body:
   }
 ```
 
-## Create a Product in Shopping Cart POST /api/products/:id/cart
+## Add a product with productId to cart
 ``` 
-Create and return a product in the shopping cart
+POST a product with productId to cart /api/products/:id/cart
 Require Authentication : true 
 Request 
   *Method: POST 
-  * URL :/api/cart
+  * URL : /api/products/:id/cart
   *Headers:
      * Content-Type: application/json
   * Body:
@@ -393,19 +392,19 @@ Headers:
 Content-type:application/json
 Body:
   json
-{ “message”: “Spot couldn’t be found”,
+{ “message”: “Product couldn’t be found”,
   “statusCode”: 404
   }
 ```
 
-## Update a Product in Shopping Cart PUT /api/cart/:id
+## Update a Product in Shopping Cart PUT /api/cartItems/:id
 ```
 Update and return an existing cart
 Require Authentication: True
 Require proper authorization: Cart must belong to the current user
 Request
 Method: PUT 
-URL : /api/cart/:id
+URL : /api/cartItems/:id
 Headers:
 Content-Type:application/json
 Body:
@@ -432,15 +431,14 @@ json{“message: “Validation Error”
 
 
 
-## Delete  a Product in Shopping Cart DELETE /api/cart/:id
+## Delete  each item in cart
 ```
-       Delete a Product
-      Delete an existing product 
+Delete single item in cart /api/cartItems/:id
 Require Authentication:  True
 Require proper authorization: Cart must belong to the current user
 Request
 Method: Delete
-URL: /api/carts/:cartId/:productId
+URL: /api/cartItems/:id
 Body: none	
 Successful Response 
 Status Code:200
@@ -452,18 +450,34 @@ Body:
   “statusCode”: 200
   }
           
-Error response: Couldn’t find a product with the specified id
-Status Code: 404
+Error response: "Unauthorized
+Status Code: 403
 Headers:
 Content-Type: application/json
 Body:
   json
-{ “message”: “Spot couldn’t be found”,
-  “statusCode”: 404
+{ “message”: “Unauthorized”,
+  “statusCode”: 403
   }
 
-Delete all Products in Shopping Cart DELETE /api/cart
-⇒same as above one.
+## Delete  entire cart /api/cartItems/current
+```
+Delete all items in cart /api/cartItems/current
+Require Authentication:  True
+Require proper authorization: Cart must belong to the current user
+Request
+Method: Delete
+URL: /api/cartItems/:id
+Body: none	
+Successful Response 
+Status Code:200
+Headers:
+  Content-Type:application/json
+Body:
+ json
+{ “message” : “Successfully deleted”,
+  “statusCode”: 200
+  }
 ```
 
 
