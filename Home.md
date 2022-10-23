@@ -1,7 +1,7 @@
 Welcome to the Artsy wiki!
 
--[API Documentation]()
--[Database Schema]()
--[Features]()
--[Redux State]()
--[User List]()
+-[API Documentation](https://github.com/haiyen2003/Etsy-clone/wiki/API-Documentation)
+-[Database Schema](https://github.com/haiyen2003/Etsy-clone/wiki/Database-Schema)
+-[Features](https://github.com/haiyen2003/Etsy-clone/wiki/Feature-List)
+-[Redux State](https://github.com/haiyen2003/Etsy-clone/wiki/Redux-State)
+-[User List](https://github.com/haiyen2003/Etsy-clone/wiki/User-Story)
