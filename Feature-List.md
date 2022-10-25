@@ -1,38 +1,54 @@
 
 # User
 
-- A user can create an account by clicking on the sign in button that will show a modal for a user to register with an email, first name, and password.
-- If a user does not wish to make an account, a user can log in as a guest (DEMOUSER).
-- After creating an account, a user can log in with an email and password.
-- By clicking the profile button in the navigation bar, a dropdown menu will show with three options: a logged in user can see their purchases and reviews, a page that shows what products the user is selling, and a sign out button.
-- Users have the option to log out after they are done using the website which will redirect them back to the homepage.
-
-# Product Listings
-
-- A logged in user has the option to sell their product by filling out valid information with an image to show the product. 
-- All products can be seen on the homepage.
-- Clicking on a product will redirect a user to a page with details of the product.
-= Logged in users who are selling a product have the option to edit with valid information.
-- If a logged in user does not wish to sell their product, the product can be deleted. 
+- Sign up user
+- Log in user
+- Log in as Demouser
+- Log out user
 
 
-# Shopping Cart
+# Ask Questions
 
-- Users have the option to add products to their cart but a user who is not logged in will have to sign in order to put things in their cart.
-- A product quantity can be increased or decreased to edit how many products a user wants.
-- Products can be removed if a user does not wish to purchase a product no longer.
-- Shopping cart will be cleared once they approve their purchase. 
+- Read all questions 
+- Read all user questions
+- Create a question
+- Update a question
+- Delete a question
 
 
-# Comments/Reviews
+# Answers/comments on answers
 
-- All users can see reviews for each individual product, however, a logged in user has the option to make a review.
-- All reviews created by a user can be seen when clicking on the profile button under the drop-down menu with the name “purchases and reviews”. This will redirect the user to a page showing the user's review and purchases.
-- On the “my reviews” page, the user can edit their own review or delete the review entirely.
-- Users cannot make a review on a product that they enlisted to sell. 
+- Read all user answers or comments on answers.
+- Create an answer to a question
+- Update an answer
+- Delete an answer
+
+
+# Upvotes
+
+- Read all upvotes on a question
+- Read all upvotes on an answer
+- Create an upvote to a question
+- Create an upvote to an answer
+- Delete an upvote to a question
+- Delete an upvote to an answer
+
+
+# Topics/Tags
+
+- Users can add topics to a question when creating a question
+- Users can remove topics of a question when editing a question
+
 
 # Search
 
-- In the search bar, all users can look up a product that they want to view. 
-- User can type in search criteria in the search bar.
-- Just by typing, it will filter out what the user is looking for and will display a message if the product is not found.
+- Users can search questions
+- Users can search answers
+- Users can search topics
+
+
+# Following
+
+- Read how many followers a user has
+- Users can follow other users
+- Users can unfollow other users
