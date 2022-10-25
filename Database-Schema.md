@@ -16,57 +16,53 @@
 | updated-at  | datetime  | not null                  |
 
 
-## `Questions`
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| content     | string    | not null                  |
-| topicId     | integer   |                           |
-| userId      | integer   | not null                  |
-| image       | string    |                           |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
-
-
-## `Answers`
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| content     | string    | not null                  |
-| questionId  | integer   | not null                  |
-| image       | string    |                           |
-| userId      | integer   | not null                  |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
-
-## `Upvotes`
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| questionId  | integer   | not null                  |
-| answerId    | integer   | not null                  |
-| userId      | integer   | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
-
-## `Topics`
+## `Products`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null                  |
+| description | string    | not null                  |
+| price       | integer   | not null                  |
+| userId      | integer   | not null                  |
+| category    | string    | not null                  |
+| highlight   | string    | not null                  |
+| previewImage| string    | not null                  |
 | created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+| updated-at  | datetime  | not null                  |
 
-## `Followers`
+
+## `Reviews`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| review      | string    | not null                  |
+| stars       | integer   | not null                  |
+| productId   | integer   | not null                  |
+| reviewImg   | string    | not null                  |
+| userId      | integer   | not null                  |
+| created_at  | datetime  | not null                  |
+| updated-at  | datetime  | not null                  |
+
+## `CartItem`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | userId      | integer   | not null                  |
-| followerId  | integer   | not null                  |
+| productId   | integer   | not null                  |
+| quantity    | integer   | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
+
+## `Images`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| url         | string    | not null                  |
+| productId   | integer   | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
